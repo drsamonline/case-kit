@@ -1,5 +1,11 @@
 # case-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="case-kit — Clinical case tracking: sections, dated symptoms, follow-ups, a timeline and a summary." width="100%">
+</p>
+<!-- visual:end -->
+
 [![live](https://img.shields.io/badge/live-online-22c55e)](https://drsamonline.github.io/case-kit/)
 [![test](https://github.com/drsamonline/case-kit/actions/workflows/test.yml/badge.svg)](https://github.com/drsamonline/case-kit/actions/workflows/test.yml)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
