@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="case-kit — Clinical case tracking: sections, dated symptoms, follow-ups, a timeline and a summary." width="100%">
+  <img src="assets/readme/card.svg" alt="case-kit: Clinical case tracking: sections, dated symptoms, follow-ups, a timeline and a summary." width="100%">
 </p>
 <!-- visual:end -->
 
